@@ -1,0 +1,7 @@
+# Cluster locale che simula il GKE di produzione di PagaPoco.
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+name: pagapoco
+nodes:
+  - role: control-plane
+  - role: worker
