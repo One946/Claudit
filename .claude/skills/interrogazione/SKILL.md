@@ -82,4 +82,5 @@ Punteggio: X ✅ · Y 🟡 · Z ❌
 3. Aggiorna `docs/techniques.md`: per ogni tecnica del Ciclo imposta il livello (`vista` → `usata` → `padroneggiata`) in base all'esito. Una tecnica diventa `padroneggiata` solo se le relative domande hanno avuto tutte ✅.
 4. Aggiungi le pillole del Ciclo in fondo a `docs/pillole.md` (crealo se non esiste), sotto un titolo `## Ciclo N`. È il ripasso cumulativo di tutti i Cicli: ogni pillola è un principio da rileggere, non il racconto della domanda.
 5. Se dal punto "Prossimo Ciclo" è emersa una modifica alla ROADMAP, proponila all'utente: non modificare `ROADMAP.md` senza il suo ok.
-6. Chiudi con una riga: il punteggio e il prossimo passo (scrivere l'articolo).
+6. Se ci sono domande con 🟡 o ❌, suggerisci all'utente di lanciare `/ripasso` per avere una scheda su quei temi.
+7. Chiudi con una riga: il punteggio e il prossimo passo (scrivere l'articolo).
