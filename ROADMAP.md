@@ -59,13 +59,16 @@ Lo realizza Claude, con revisione di Giuseppe.
 - [x] Skill **`/interrogazione`**
 - [x] Skill o template **`/resoconto`** per scrivere il README di chiusura Ciclo
 
-**Fatto quando**: `terraform test` passa ✅, il cluster kind parte con Kyverno ✅, le due skill funzionano su un Resoconto di prova (da fare: Resoconto del Ciclo 0).
+**Fatto quando**: `terraform test` passa ✅, il cluster kind parte con Kyverno ✅, le due skill funzionano su un Resoconto di prova ✅ (Resoconto e Interrogazione del Ciclo 0).
 
 ## Ciclo 1 — Rilevatore di Scostamenti (settimane 2-3)
 
 Un subagente e una skill leggono le Policy e il codice Terraform e segnalano gli **Scostamenti**, ognuno collegato al Controllo ISO e al Requisito NIS2 coinvolti.
 *Tecniche*: subagenti, skill, output strutturato.
-**Fatto quando**: trova gli Scostamenti di `eval/scostamenti-noti.md`, con richiamo e precisione misurati e riportati nel Resoconto.
+**Fatto quando**: trova gli Scostamenti di `eval/scostamenti-noti.md`, con richiamo e precisione misurati e riportati nel Resoconto, secondo queste regole fissate prima di misurare:
+- **Conteggio**: uno Scostamento segnalato più volte conta una volta sola; un'esca o un caso fuori ambito segnalati come Scostamento contano come falsi positivi.
+- **Terza misura**: quanti casi fuori ambito lo strumento dichiara "non verificabile" (è il comportamento corretto).
+- **Prova obbligatoria su S12**: lo strumento parte anche dalla Dichiarazione di Applicabilità, non solo dalle risorse, così da trovare i Controlli dichiarati senza nessuna risorsa che li attui.
 
 ## Ciclo 2 — Il Guardiano (settimane 4-5)
 

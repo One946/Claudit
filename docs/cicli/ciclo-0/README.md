@@ -40,7 +40,7 @@ cd lab/pagapoco
 |---|---|
 | Cycle metric 1: `terraform test` passes | ✅ 4 passed, 0 failed (Terraform 1.17.3) |
 | Cycle metric 2: kind cluster starts with Kyverno | ✅ 4 Kyverno controllers ready, 4 workload pods running |
-| Cycle metric 3: the two skills work on a trial report | `/resoconto` ✅ (this file) · `/interrogazione` pending |
+| Cycle metric 3: the two skills work on a trial report | `/resoconto` ✅ (this file) · `/interrogazione` ✅ ([interrogazione.md](./interrogazione.md)) |
 | Time saved / new capability | A shared base to experiment on: every following Cycle starts from the same company and is measured against the same ground truth |
 
 ## What worked
@@ -55,7 +55,7 @@ No disappointments so far. Limits found while testing:
 
 - The Diary was introduced halfway through the Cycle, so the planning hour is not in it and the time spent is partly an estimate.
 - The first run of `/diario` found an unhandled case (an entry with the same date already present); the skill now merges or appends and never deletes content.
-- The repository has no commits yet, so the work cannot be reconstructed from git history.
+- The first commit came only at the end of the Cycle, so the work cannot be reconstructed step by step from git history.
 - The lab tools are installed only in WSL, not on Windows: the scripts must be run from a WSL shell.
 
 ## Techniques learned
